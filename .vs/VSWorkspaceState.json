@@ -1,0 +1,13 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src",
+    "\\src\\ua",
+    "\\src\\ua\\customs",
+    "\\src\\ua\\customs\\model",
+    "\\src\\ua\\customs\\service",
+    "\\src\\ua\\customs\\util"
+  ],
+  "SelectedNode": "\\src\\ua\\customs\\CustomsApp.java",
+  "PreviewInSolutionExplorer": false
+}
